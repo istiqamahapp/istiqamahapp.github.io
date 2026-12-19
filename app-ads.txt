@@ -1,1 +1,12 @@
+# app-ads.txt - Authorized Sellers for Apps (IAB Tech Lab spec v1.0)
+# Upload to the root of the developer website listed on your store page:
+#   https://yourdomain.com/app-ads.txt
+# Format: <ad system domain>, <publisher account ID>, <DIRECT|RESELLER>, <certification authority ID (optional)>
+
+# Google AdMob - replace with your publisher ID (AdMob > Settings > Account information)
 google.com, pub-8250576259487020, DIRECT, f08c47fec0942fa0
+
+# Add one line per extra ad network, copied from that network's dashboard, e.g.:
+# facebook.com, YOUR_META_APP_ID, RESELLER, c3e20eee3f780d68
+# unity.com, YOUR_UNITY_GAME_ID, DIRECT, 96cabb5fbdde37a7
+# applovin.com, YOUR_APPLOVIN_SDK_KEY, DIRECT

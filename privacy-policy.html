@@ -12,28 +12,45 @@ a{color:#0f7a4f}.muted{color:#5b6b63}
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Istiqamah: Muslim Daily Tracker (Android app, package <code>com.iotek3.schduler</code>)<br>Last updated: 19 December 2026</p>
+<p class="muted">Istiqamah: Muslim Daily Tracker (Android app, package <code>com.iotek3.schduler</code>)<br>Last updated: 25 December 2026</p>
 
 <p>This policy explains what information Istiqamah: Muslim Daily Tracker ("the app", "we") uses, why, and the choices you have. The app is made by an independent developer. If you have any questions, contact us at <a href="https://github.com/istiqamahapp/istiqamahapp.github.io/issues">our GitHub page</a>.</p>
 
 <h2>1. Summary</h2>
 <ul>
 <li>We do not ask you to create an account and we do not run our own servers.</li>
-<li>Your checklists, prayer records, tasks, notes and settings are stored only on your device.</li>
-<li>Your location is used only to calculate prayer times and is not stored by us.</li>
+<li>Your checklists, prayer records, tasks, notes and settings are stored on your device. They are copied elsewhere only if you turn on Google Drive backup, create a backup file, or move to a new phone.</li>
+<li>Excused days are private health information. They stay on your device and are left out of backups unless you choose to include them.</li>
+<li>Your location is used only for prayer times, fasting times and the Qibla direction. The app keeps your last approximate location on your device. We never receive it.</li>
 <li>The app shows ads through Google AdMob, which may collect device identifiers. Users in the EEA, UK and Switzerland are asked for consent first.</li>
 <li>Optional donations are processed by Google Play. We never see your payment details.</li>
 </ul>
 
 <h2>2. Data stored on your device</h2>
-<p>Everything you enter in the app, such as prayer check-ins, Quran and dhikr progress, personal tasks, notes, reminder times and preferences, is saved in a local database on your phone. It is not uploaded to us or to anyone else. Android cloud backup is turned off for the app, so this data is not copied to your Google account. Uninstalling the app or clearing its data deletes it permanently.</p>
+<p>Everything you enter in the app, such as prayer check-ins, missed prayers, fasts, Quran and dhikr progress, personal tasks, notes, reminder times and preferences, is saved on your phone. It is not sent to us.</p>
+<p><strong>Google Drive backup (optional).</strong> This is off unless you turn on Google Drive backup in the app's settings. When it is on, Android's own backup service saves a copy of the app's data to your Google account and can restore it if you reinstall the app or change phones. We cannot see these backups. Google handles them under its <a href="https://policies.google.com/privacy">privacy policy</a>. You can turn the setting off at any time to stop new backups, and delete existing ones from your Google account.</p>
+<p><strong>Backup files (optional).</strong> You can also create a backup file and choose where to save it. It contains your prayer, missed prayer, fasting and Quran records. Anyone who can open the file can read it, so keep it somewhere safe.</p>
+<p>If you move to a new phone with Android's direct transfer, Android may copy the app's data, including excused days, straight to the new phone.</p>
+<p>Uninstalling the app or clearing its data deletes what is on your phone. It does not delete Google Drive backups or backup files you made.</p>
 
-<h2>3. Location and prayer times</h2>
+<h2>3. Excused days (health information)</h2>
+<p>You can choose to mark days when prayer isn't due, for example during menstruation or postnatal bleeding. The app uses these days only to keep your streaks going, to leave those days out of your missed prayers, and to add missed Ramadan fasts to the fasts you need to make up.</p>
+<ul>
+<li>The days are saved on your phone. They are not sent to us, and they are never shared with advertisers or used for ads.</li>
+<li>They are left out of Google Drive backups and backup files unless you turn on <em>Include in backups</em> on the Excused days screen. You can turn it off again at any time.</li>
+<li>The screen that lists them shows no ads and blocks screenshots.</li>
+<li>In Ramadan, the day is also marked as not fasted in your fasting record, without the reason. That record is part of your backups if you use them.</li>
+<li>You can clear any day by tapping it again.</li>
+</ul>
+
+<h2>4. Location, prayer times and Qibla</h2>
 <p>If you allow location access, the app reads your device's location to work out prayer times (and Suhoor/Iftar times) for where you are. To do this, the latitude and longitude are sent over a secure connection to the AlAdhan prayer-times service (<a href="https://aladhan.com">aladhan.com</a>), together with your chosen calculation method. AlAdhan returns the prayer times and its own privacy practices apply to that request. If the service can't be reached, the times are calculated on your device instead.</p>
-<p>The app does not track your location in the background, does not keep a location history, and does not share your location with advertisers. You can refuse or withdraw location permission at any time in Android settings; you can still use the app, but prayer times may be less accurate.</p>
+<p>To show the name of your city and choose a calculation method, the app also asks your phone's address lookup service, which is usually provided by Google, which place those coordinates are in. The Qibla direction is worked out on your device.</p>
+<p>The app saves your last location on your phone so that the home screen widget and prayer alerts work while the app is closed. It is rounded to about 1 km and saved with the city, country, time zone and that day's prayer times. Only the latest place is kept, and it is left out of backups. It is deleted when you next open the app's home screen after withdrawing location permission, or when you uninstall the app.</p>
+<p>The app does not track your location in the background, does not keep a history of where you have been, and does not share your location with advertisers. You can refuse or withdraw location permission at any time in Android settings; you can still use the app, but prayer times may be less accurate.</p>
 
-<h2>4. Advertising (Google AdMob)</h2>
-<p>The app is free and is supported by banner ads served by Google AdMob. To show and measure ads, and to prevent fraud, the Google Mobile Ads SDK may collect and process:</p>
+<h2>5. Advertising (Google AdMob)</h2>
+<p>The app is free and is supported by ads served by Google AdMob. To show and measure ads, and to prevent fraud, the Google Mobile Ads SDK may collect and process:</p>
 <ul>
 <li>your device's advertising ID (Android Advertising ID) and app set ID,</li>
 <li>approximate location derived from your IP address,</li>
@@ -41,37 +58,43 @@ a{color:#0f7a4f}.muted{color:#5b6b63}
 <li>interactions with ads, crash and performance data related to ads.</li>
 </ul>
 <p>This data is collected and processed by Google, not by us. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
-<p><strong>Consent (EEA, UK and Switzerland).</strong> If you are in one of these regions, the app uses Google's User Messaging Platform to ask for your consent before any ads are requested. You can accept, reject, or choose your settings. You can change your choice at any time from <em>Settings → Privacy options</em> in the app. If you don't consent to personalised ads, you may still see non-personalised or limited ads.</p>
+<p><strong>Consent (EEA, UK and Switzerland).</strong> If you are in one of these regions, the app uses Google's User Messaging Platform to ask for your consent before any ads are requested. You can accept, reject, or choose your settings. You can change your choice at any time with <em>Privacy options</em> in the app's settings (under <em>Help and about</em> in newer versions). If you don't consent to personalised ads, you may still see non-personalised or limited ads.</p>
 <p><strong>Personalised ads elsewhere.</strong> You can reset your advertising ID or opt out of ads personalisation in Android under <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>, depending on your device).</p>
-<p>We avoid showing ads on worship screens such as Tasbih, Azkar and Duas.</p>
+<p>We do not show ads on the Tasbih, Azkar, Duas, Qibla, Milestones, Missed prayers and Excused days screens.</p>
 
-<h2>5. Donations (Google Play Billing)</h2>
+<h2>6. Donations (Google Play Billing)</h2>
 <p>You can choose to support the app with an in-app donation. Purchases are handled entirely by Google Play. We receive only confirmation that a purchase was completed; we never receive your card details, billing address or other payment information. Google Play's terms and <a href="https://policies.google.com/privacy">privacy policy</a> apply to these payments.</p>
 
-<h2>6. Notifications</h2>
-<p>If you allow notifications, the app schedules prayer and task reminders locally on your device. No reminder data is sent off the device.</p>
+<h2>7. Notifications</h2>
+<p>If you allow notifications, the app schedules prayer alerts and task reminders on your device. No reminder data is sent off the device.</p>
 
-<h2>7. What we don't do</h2>
+<h2>8. Other services the app connects to</h2>
+<ul>
+<li><strong>Recitation audio.</strong> When you tap Reciter on a dua from the Quran, the audio is streamed from <a href="https://everyayah.com">everyayah.com</a>. Like any website, it receives your IP address and the recitation you asked for.</li>
+<li><strong>Find a masjid.</strong> This opens your maps app, or Google Maps in your browser, with a search for masjids nearby. The app does not send your location with it. The maps app's own privacy policy applies.</li>
+</ul>
+
+<h2>9. What we don't do</h2>
 <ul>
 <li>We don't sell your personal information.</li>
 <li>We don't use analytics or tracking tools of our own.</li>
-<li>We don't access your contacts, photos, files, microphone or camera.</li>
+<li>We don't access your contacts, photos, microphone or camera. The app only opens or creates files that you pick yourself for backups.</li>
 </ul>
 
-<h2>8. Children</h2>
+<h2>10. Children</h2>
 <p>The app is not directed at children under 13 and we do not knowingly collect personal information from children. Ads in the app are not intended to be personalised for children.</p>
 
-<h2>9. Security and retention</h2>
-<p>Network requests made by the app use encrypted HTTPS connections. Because we don't hold your data on our own servers, we have nothing to retain or delete on our side; data on your device stays until you delete it or uninstall the app. For data held by Google (ads or payments), Google's retention policies apply.</p>
+<h2>11. Security and retention</h2>
+<p>Network requests made by the app use encrypted HTTPS connections. Because we don't hold your data on our own servers, we have nothing to retain or delete on our side; data on your device stays until you delete it or uninstall the app, and backups stay until you delete them or Google removes them. For data held by Google (ads or payments), Google's retention policies apply.</p>
 
-<h2>10. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or UK GDPR, or Californian law), you may have the right to access, correct, delete or object to the processing of your personal data, and to withdraw consent. Since your app data is on your device, you can view, change or delete it directly. For ad-related data, use the in-app Privacy options or Google's tools linked above. You may also contact us, or complain to your local data protection authority.</p>
+<h2>12. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or UK GDPR, or Californian law), you may have the right to access, correct, delete or object to the processing of your personal data, and to withdraw consent. Since your app data is on your device or in backups you control, you can view, change or delete it directly. For ad-related data, use the in-app Privacy options or Google's tools linked above. You may also contact us, or complain to your local data protection authority.</p>
 
-<h2>11. Changes to this policy</h2>
+<h2>13. Changes to this policy</h2>
 <p>We may update this policy when the app changes. The new version will be posted on this page with a new "Last updated" date.</p>
 
-<h2>12. Contact</h2>
-<p>Email: <a href="https://github.com/istiqamahapp/istiqamahapp.github.io/issues">our GitHub page</a></p>
+<h2>14. Contact</h2>
+<p>Contact us through <a href="https://github.com/istiqamahapp/istiqamahapp.github.io/issues">our GitHub page</a>.</p>
 
 <p class="muted"><a href="index.html">← Back to home</a></p>
 </body>

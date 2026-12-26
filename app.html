@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Istiqamah: Muslim Daily Tracker</title>
-<meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.iotek3.schduler">
+<!-- Share link used by the app. Android phones go to Google Play, everything else to the app page. Keep this address working. -->
+<script>
+location.replace(/Android/i.test(navigator.userAgent)?'https://play.google.com/store/apps/details?id=com.iotek3.schduler':'./');
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=./"></noscript>
 <meta name="description" content="Track your daily Salah, Quran reading, dhikr and your own daily tasks.">
 <meta property="og:title" content="Istiqamah: Muslim Daily Tracker">
 <meta property="og:description" content="Track your daily Salah, Quran reading, dhikr and your own daily tasks.">
@@ -21,5 +25,6 @@ a{display:inline-block;background:#0f5132;color:#fff;padding:12px 24px;border-ra
 <img src="app-icon.png" width="96" height="96" alt="">
 <h1>Istiqamah: Muslim Daily Tracker</h1>
 <p><a href="https://play.google.com/store/apps/details?id=com.iotek3.schduler">Get it on Google Play</a></p>
+<p><a href="./">About the app</a></p>
 </body>
 </html>
